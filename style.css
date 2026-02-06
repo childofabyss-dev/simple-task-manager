@@ -1,0 +1,181 @@
+*, *::after, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.fs-16 {
+    font-size: 16px;
+}
+
+.fw-b {
+    font-weight: bold;
+}
+
+.f-st-i {
+    font-style: italic;
+}
+
+.hidden {
+    display: none;
+}
+
+/* main container */
+#main-container {
+    background-color: #D9D9D9;
+    height: 100%;
+    min-width: 400px;
+    padding: 10vw 15vw;
+
+    /* flex */
+    display: flex;
+    flex-direction: column;
+}
+
+/* tasks container */
+
+#tasks-container {
+    overflow-y: auto;
+    /* font-size: 5vw; */
+    font-size: clamp(16px, 5vw, 50px);
+    position: relative;
+
+    /* flex item properties */
+    flex: 1 1 80%;
+
+    /* flex properties */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* add-task-btn-container */
+
+#add-task-btn-container {
+
+    /* flex-item properties */
+    flex: 1 1 0;
+
+    /* flex properties */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#add-task {
+    background-color: #D9D9D9;
+    border: none;
+    aspect-ratio: 1/1;
+    width: clamp(40px, 10vw,60px);
+    /* width: 10vw; */
+}
+
+
+/* task details modal */
+
+.task-details-modal {
+    height: 100%;
+    width: 80%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: clamp(20px, 1.5vw,48px);
+    position: absolute;
+    
+    
+    /* flex properties */
+    display: flex;
+    flex-direction: row;
+}
+
+#task-details-modal-form {
+    background-color: #413A3A;
+    padding-top: 10%;
+    padding-left: 10vw;
+    padding-right: 10vw;
+
+    /* flex item properties */
+    flex: 1 1 100%;
+
+    /* flex properties */
+    display: flex;
+    flex-direction: column;
+    gap: min(20px, 5vw,50px);
+}
+
+#new-task-form > * {
+    flex-shrink: 1;
+}
+
+.field-group {
+
+    /* flex properties */
+    display: flex;
+    flex-direction: column;
+    gap: clamp(10px, 2vw , 30px)
+}
+
+#task-title {
+    /* flex item properties */
+    height: clamp(50px, 5vw, 200px);
+    flex-grow: 1;
+}
+
+#task-description {
+    /* flex item properties */
+    height: clamp(100px, 10vw, 400px);
+    flex-grow: 1;
+}
+
+.submit-btn {
+
+    /* padding-top: 20px; */
+    padding-top: clamp(20px, 3vw,40px);
+
+    /* flex properties */
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+#new-task-submit {
+    width: min(70px, 20vw, 120px);
+    aspect-ratio: 3/1;
+    min-height: 40px;
+    border-radius: 10px;
+}
+
+
+/* task */
+.task {
+    background-color: #866767;
+    border-radius: 20px;
+    max-height: 50px;
+
+    /* flex properties */
+    display: flex;
+
+    /* flex item properties */
+    flex-grow: 1;
+}
+
+.task {
+    aspect-ratio: 1/1;
+    min-height: 25px;
+
+}
+
+#default-text {
+    /* change later */
+    margin-left: 25px;
+}
+
+
